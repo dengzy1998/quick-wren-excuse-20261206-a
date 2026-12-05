@@ -1,0 +1,6 @@
+The migration ran fine. It just ran on production instead of staging, which, in hindsight, was the only difference that mattered. [129 chars]
+I didn't delete the database. I ran DROP TABLE users on the replica, and the replica was, technically, also production. [119 chars]
+The backup exists. It's from March. The good news is March was a very good month for us. [88 chars]
+I typed the command in the wrong terminal. In my defense, both terminals were named prod. [89 chars]
+The database is not gone. It's just empty now, which is a different problem, and arguably a simpler one. [104 chars]
+I ran the cleanup script. It cleaned up. I don't see why we're calling it a wipe when it did exactly what it says. [114 chars]
